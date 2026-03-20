@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto Login</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="estilos/style.css" media="all">
     <link rel="stylesheet" href="estilos/media-queries.css">
 </head>
@@ -17,9 +18,21 @@
             <div id="formulario">
                 <h1>Login</h1>
                 <p>Seja bem-vindo(a) novamente. Faça login para acessar sua conta e poder fazer as configurações no seu ambiente.</p>
+            
+                <form action="login.php" method="post" autocomplete="on">
+                    <div class="campo">
+                        <label for="ilogin"><span class="material-icons">perm_identity</span></label>
+                        <input type="email" name="login" id="ilogin" placeholder="Seu e-mail" required autocomplete="email">
+                    </div>
+                    <div class="campo">
+                        <label for="isenha"><span class="material-icons">key</span></label>
+                        <input type="password" name="Senha" id="isenha" placeholder="Sua senha" required autocomplete="current-password" minlength="8" maxlength="20">
+                    </div>
+                    <input type="submit" value="Entrar">
+                    <a href="#" id="botao">Esqueci a senha <span id="email-icon" class="material-icons">mail</span></a>
+                </form>
             </div>
 
-            
         </section>
     </main>
 </body>
