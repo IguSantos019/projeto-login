@@ -15,6 +15,7 @@ Grandes telas: acima de 1200px
     }
     section#login {
         width: 90vw;
+        height: 400px;
     }
     div#image {
         float: left;
@@ -25,12 +26,23 @@ Grandes telas: acima de 1200px
     div#formulario {
         float: right;
         width: 70%;
+        
     }
     div#formulario h1 {
         font-size: 1.5em;
 }
     div#formulario p {
         font-size: 1em;
+        margin: 30px 0px; 
+    }
+    div.campo {
+        height: 50px;
+    }
+    div.campo > input {
+        transform: translateY(-7px);
+    }
+    form > a#botao, form > input[type=submit] {
+        height: 50px;
     }
 }
 
@@ -40,6 +52,7 @@ Grandes telas: acima de 1200px
     }
     section#login {
         width: 900px;
+        height: 415px;
     }
     div#image {
         float: right;
@@ -49,6 +62,27 @@ Grandes telas: acima de 1200px
     div#formulario {
         float: left;
         width: 50%;
+        height: 600px;
+    }
+    div#formulario h1 {
+        font-size: 1.5em;
+}
+    div#formulario p {
+        font-size: 1em;
+        margin: 30px 0px; 
+    }
+    div.campo {
+        height: 50px;
+    }
+    div.campo > input {
+        transform: translateY(-7px);
+    }
+    form > a#botao, form > input[type=submit] {
+        height: 50px;
+        
+    }
+    form > a#botao {
+        padding-top: 5px;
     }
 }
 
